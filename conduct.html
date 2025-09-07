@@ -1,0 +1,56 @@
+<html>
+
+<head>
+    <title>form page</title>
+    <link rel="stylesheet" type="text/css" href="conduct.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="main-address">
+            <h4>TELL US YOUR NAME</h4>
+            <p id="username-content"></p>
+            <h4>ENTER YOUR EMAIL</h4>
+            <p id="email-content"></p>
+            <h4>ENTER PHONE NUMBER </h4>
+            <p id="id-container"></p>
+            <h4>MESSAGE*</h4>
+            <p id="textpara"></p>
+        </div>
+        <form novalidate class="sec-container" action="#" method="post">
+            <p class="message">Send Us A Message</p>
+            <div class="cl-container">
+                <p class="header">TELL US YOUR NAME*</p><br />
+                <div class="cl-inputs">
+                    <input type="text" class="cl-First" id="firstname" placeholder="First name" required />
+                    <input type="text" class="cl-second" id="lastname" placeholder="Last name" required />
+                </div>
+            </div>
+            <div class="cl-email">
+                <p class="cl-enter">ENTER YOUR EMAIL*</p>
+                <div>
+                    <input type="email" class="wp-general" id="email-input" placeholder="Eg.example@email.com"
+                        required />
+                </div>
+            </div>
+            <div class="cl-email">
+                <p class="cl-enter">ENTER YOUR NUMBER*</p>
+                <div>
+                    <input type="number" class="wp-general" id="id-number" placeholder="Eg.+1 800 000000" required />
+                </div>
+            </div>
+            <div class="cl-email">
+                <p class="cl-enter">MESSAGE*</p>
+                <div>
+                    <textarea class="cl-textarea" id="textData" placeholder="Eg.Write us a mesaage" required></textarea>
+                </div>
+            </div>
+            <div class="cl-btn">
+                <button id="submit-button" type="submit">SEND MESSAGE</button>
+            </div>
+        </form>
+    </div>
+    <script src="conduct.js"></script>
+</body>
+
+</html>
